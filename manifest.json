@@ -725,21 +725,21 @@
     },
     {
       "index": 1,
-      "timestamp_seconds": 0.233,
+      "timestamp_seconds": 0.517,
       "reason": "move",
-      "path": ".motiscope\\video-a84dddf2\\frames\\frame_001_t0.23s_move.png"
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_001_t0.52s_move.png"
     },
     {
       "index": 2,
-      "timestamp_seconds": 0.75,
+      "timestamp_seconds": 0.692,
       "reason": "move",
-      "path": ".motiscope\\video-a84dddf2\\frames\\frame_002_t0.75s_move.png"
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_002_t0.69s_move.png"
     },
     {
       "index": 3,
-      "timestamp_seconds": 1.108,
+      "timestamp_seconds": 1.2,
       "reason": "move",
-      "path": ".motiscope\\video-a84dddf2\\frames\\frame_003_t1.11s_move.png"
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_003_t1.2s_move.png"
     },
     {
       "index": 4,
@@ -749,9 +749,9 @@
     },
     {
       "index": 5,
-      "timestamp_seconds": 1.967,
+      "timestamp_seconds": 2.025,
       "reason": "move",
-      "path": ".motiscope\\video-a84dddf2\\frames\\frame_005_t1.97s_move.png"
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_005_t2.02s_move.png"
     },
     {
       "index": 6,
@@ -761,160 +761,256 @@
     },
     {
       "index": 7,
-      "timestamp_seconds": 2.833,
-      "reason": "keypose",
-      "path": ".motiscope\\video-a84dddf2\\frames\\frame_007_t2.83s_keypose.png"
+      "timestamp_seconds": 2.683,
+      "reason": "move",
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_007_t2.68s_move.png"
     },
     {
       "index": 8,
-      "timestamp_seconds": 3.333,
-      "reason": "keypose",
-      "path": ".motiscope\\video-a84dddf2\\frames\\frame_008_t3.33s_keypose.png"
+      "timestamp_seconds": 3.083,
+      "reason": "move",
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_008_t3.08s_move.png"
     },
     {
       "index": 9,
-      "timestamp_seconds": 3.717,
-      "reason": "move",
-      "path": ".motiscope\\video-a84dddf2\\frames\\frame_009_t3.72s_move.png"
+      "timestamp_seconds": 3.333,
+      "reason": "keypose",
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_009_t3.33s_keypose.png"
     },
     {
       "index": 10,
-      "timestamp_seconds": 4.125,
+      "timestamp_seconds": 3.667,
       "reason": "move",
-      "path": ".motiscope\\video-a84dddf2\\frames\\frame_010_t4.12s_move.png"
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_010_t3.67s_move.png"
     },
     {
       "index": 11,
-      "timestamp_seconds": 4.5,
-      "reason": "peak",
-      "path": ".motiscope\\video-a84dddf2\\frames\\frame_011_t4.5s_peak.png"
+      "timestamp_seconds": 4.125,
+      "reason": "move",
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_011_t4.12s_move.png"
     },
     {
       "index": 12,
-      "timestamp_seconds": 5.0,
+      "timestamp_seconds": 4.5,
       "reason": "peak",
-      "path": ".motiscope\\video-a84dddf2\\frames\\frame_012_t5s_peak.png"
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_012_t4.5s_peak.png"
     },
     {
       "index": 13,
-      "timestamp_seconds": 5.483,
-      "reason": "peak",
-      "path": ".motiscope\\video-a84dddf2\\frames\\frame_013_t5.48s_peak.png"
+      "timestamp_seconds": 4.817,
+      "reason": "keypose",
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_013_t4.82s_keypose.png"
     },
     {
       "index": 14,
-      "timestamp_seconds": 6.091,
+      "timestamp_seconds": 5.163,
       "reason": "move",
-      "path": ".motiscope\\video-a84dddf2\\frames\\frame_014_t6.09s_move.png"
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_014_t5.16s_move.png"
     },
     {
       "index": 15,
-      "timestamp_seconds": 6.5,
+      "timestamp_seconds": 5.667,
       "reason": "move",
-      "path": ".motiscope\\video-a84dddf2\\frames\\frame_015_t6.5s_move.png"
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_015_t5.67s_move.png"
     },
     {
       "index": 16,
-      "timestamp_seconds": 7.333,
+      "timestamp_seconds": 6.061,
       "reason": "move",
-      "path": ".motiscope\\video-a84dddf2\\frames\\frame_016_t7.33s_move.png"
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_016_t6.06s_move.png"
     },
     {
       "index": 17,
-      "timestamp_seconds": 7.583,
-      "reason": "move",
-      "path": ".motiscope\\video-a84dddf2\\frames\\frame_017_t7.58s_move.png"
+      "timestamp_seconds": 6.467,
+      "reason": "keypose",
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_017_t6.47s_keypose.png"
     },
     {
       "index": 18,
-      "timestamp_seconds": 8.267,
-      "reason": "peak",
-      "path": ".motiscope\\video-a84dddf2\\frames\\frame_018_t8.27s_peak.png"
+      "timestamp_seconds": 6.708,
+      "reason": "move",
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_018_t6.71s_move.png"
     },
     {
       "index": 19,
-      "timestamp_seconds": 9.017,
-      "reason": "peak",
-      "path": ".motiscope\\video-a84dddf2\\frames\\frame_019_t9.02s_peak.png"
+      "timestamp_seconds": 6.917,
+      "reason": "move",
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_019_t6.92s_move.png"
     },
     {
       "index": 20,
-      "timestamp_seconds": 9.841,
+      "timestamp_seconds": 7.125,
       "reason": "move",
-      "path": ".motiscope\\video-a84dddf2\\frames\\frame_020_t9.84s_move.png"
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_020_t7.12s_move.png"
     },
     {
       "index": 21,
-      "timestamp_seconds": 10.517,
-      "reason": "peak",
-      "path": ".motiscope\\video-a84dddf2\\frames\\frame_021_t10.52s_peak.png"
+      "timestamp_seconds": 7.433,
+      "reason": "keypose",
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_021_t7.43s_keypose.png"
     },
     {
       "index": 22,
-      "timestamp_seconds": 11.017,
-      "reason": "peak",
-      "path": ".motiscope\\video-a84dddf2\\frames\\frame_022_t11.02s_peak.png"
+      "timestamp_seconds": 7.667,
+      "reason": "move",
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_022_t7.67s_move.png"
     },
     {
       "index": 23,
-      "timestamp_seconds": 11.45,
-      "reason": "keypose",
-      "path": ".motiscope\\video-a84dddf2\\frames\\frame_023_t11.45s_keypose.png"
+      "timestamp_seconds": 8.151,
+      "reason": "move",
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_023_t8.15s_move.png"
     },
     {
       "index": 24,
-      "timestamp_seconds": 11.75,
-      "reason": "keypose",
-      "path": ".motiscope\\video-a84dddf2\\frames\\frame_024_t11.75s_keypose.png"
+      "timestamp_seconds": 8.353,
+      "reason": "move",
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_024_t8.35s_move.png"
     },
     {
       "index": 25,
-      "timestamp_seconds": 12.117,
+      "timestamp_seconds": 8.605,
       "reason": "move",
-      "path": ".motiscope\\video-a84dddf2\\frames\\frame_025_t12.12s_move.png"
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_025_t8.61s_move.png"
     },
     {
       "index": 26,
-      "timestamp_seconds": 12.617,
-      "reason": "peak",
-      "path": ".motiscope\\video-a84dddf2\\frames\\frame_026_t12.62s_peak.png"
+      "timestamp_seconds": 8.807,
+      "reason": "move",
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_026_t8.81s_move.png"
     },
     {
       "index": 27,
-      "timestamp_seconds": 13.125,
+      "timestamp_seconds": 9.059,
       "reason": "move",
-      "path": ".motiscope\\video-a84dddf2\\frames\\frame_027_t13.12s_move.png"
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_027_t9.06s_move.png"
     },
     {
       "index": 28,
-      "timestamp_seconds": 13.5,
+      "timestamp_seconds": 9.283,
       "reason": "peak",
-      "path": ".motiscope\\video-a84dddf2\\frames\\frame_028_t13.5s_peak.png"
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_028_t9.28s_peak.png"
     },
     {
       "index": 29,
-      "timestamp_seconds": 13.767,
-      "reason": "keypose",
-      "path": ".motiscope\\video-a84dddf2\\frames\\frame_029_t13.77s_keypose.png"
+      "timestamp_seconds": 9.463,
+      "reason": "move",
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_029_t9.46s_move.png"
     },
     {
       "index": 30,
-      "timestamp_seconds": 14.133,
+      "timestamp_seconds": 9.715,
       "reason": "move",
-      "path": ".motiscope\\video-a84dddf2\\frames\\frame_030_t14.13s_move.png"
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_030_t9.71s_move.png"
     },
     {
       "index": 31,
+      "timestamp_seconds": 9.917,
+      "reason": "move",
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_031_t9.92s_move.png"
+    },
+    {
+      "index": 32,
+      "timestamp_seconds": 10.169,
+      "reason": "move",
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_032_t10.17s_move.png"
+    },
+    {
+      "index": 33,
+      "timestamp_seconds": 10.422,
+      "reason": "move",
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_033_t10.42s_move.png"
+    },
+    {
+      "index": 34,
+      "timestamp_seconds": 10.624,
+      "reason": "move",
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_034_t10.62s_move.png"
+    },
+    {
+      "index": 35,
+      "timestamp_seconds": 10.825,
+      "reason": "move",
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_035_t10.82s_move.png"
+    },
+    {
+      "index": 36,
+      "timestamp_seconds": 11.017,
+      "reason": "peak",
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_036_t11.02s_peak.png"
+    },
+    {
+      "index": 37,
+      "timestamp_seconds": 11.229,
+      "reason": "move",
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_037_t11.23s_move.png"
+    },
+    {
+      "index": 38,
+      "timestamp_seconds": 11.481,
+      "reason": "move",
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_038_t11.48s_move.png"
+    },
+    {
+      "index": 39,
+      "timestamp_seconds": 11.683,
+      "reason": "move",
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_039_t11.68s_move.png"
+    },
+    {
+      "index": 40,
+      "timestamp_seconds": 12.167,
+      "reason": "move",
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_040_t12.17s_move.png"
+    },
+    {
+      "index": 41,
+      "timestamp_seconds": 12.54,
+      "reason": "move",
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_041_t12.54s_move.png"
+    },
+    {
+      "index": 42,
+      "timestamp_seconds": 12.767,
+      "reason": "move",
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_042_t12.77s_move.png"
+    },
+    {
+      "index": 43,
+      "timestamp_seconds": 13.21,
+      "reason": "move",
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_043_t13.21s_move.png"
+    },
+    {
+      "index": 44,
+      "timestamp_seconds": 13.566,
+      "reason": "move",
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_044_t13.57s_move.png"
+    },
+    {
+      "index": 45,
+      "timestamp_seconds": 13.967,
+      "reason": "peak",
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_045_t13.97s_peak.png"
+    },
+    {
+      "index": 46,
+      "timestamp_seconds": 14.167,
+      "reason": "peak",
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_046_t14.17s_peak.png"
+    },
+    {
+      "index": 47,
       "timestamp_seconds": 14.533,
       "reason": "keypose",
-      "path": ".motiscope\\video-a84dddf2\\frames\\frame_031_t14.53s_keypose.png"
+      "path": ".motiscope\\video-a84dddf2\\frames\\frame_047_t14.53s_keypose.png"
     }
   ],
   "motion_json": ".motiscope\\video-a84dddf2\\motion.json",
   "report": ".motiscope\\video-a84dddf2\\report.md",
   "extraction": {
     "mode": "decomposed",
-    "allocation": "weighted",
+    "allocation": "uniform",
     "motion_segments": 21,
     "moves": 21,
     "transitions": 0,
@@ -925,152 +1021,152 @@
         "end_s": 0.233,
         "kind": "move",
         "peak_energy": 42.229,
-        "frames": 3,
-        "fps": 12.9
+        "frames": 5,
+        "fps": 21.5
       },
       {
         "start_s": 0.517,
         "end_s": 0.75,
         "kind": "move",
         "peak_energy": 88.562,
-        "frames": 3,
-        "fps": 12.9
+        "frames": 5,
+        "fps": 21.5
       },
       {
         "start_s": 1.017,
         "end_s": 1.2,
         "kind": "move",
         "peak_energy": 47.271,
-        "frames": 3,
-        "fps": 16.4
+        "frames": 4,
+        "fps": 21.9
       },
       {
         "start_s": 1.517,
         "end_s": 1.7,
         "kind": "move",
         "peak_energy": 21.25,
-        "frames": 3,
-        "fps": 16.4
+        "frames": 4,
+        "fps": 21.9
       },
       {
         "start_s": 1.967,
         "end_s": 2.2,
         "kind": "move",
         "peak_energy": 60.469,
-        "frames": 3,
-        "fps": 12.9
+        "frames": 5,
+        "fps": 21.5
       },
       {
         "start_s": 2.483,
         "end_s": 2.733,
         "kind": "move",
         "peak_energy": 54.865,
-        "frames": 3,
-        "fps": 12.0
+        "frames": 6,
+        "fps": 24.0
       },
       {
         "start_s": 2.983,
         "end_s": 3.233,
         "kind": "move",
         "peak_energy": 59.115,
-        "frames": 3,
-        "fps": 12.0
+        "frames": 6,
+        "fps": 24.0
       },
       {
         "start_s": 3.467,
         "end_s": 3.717,
         "kind": "move",
         "peak_energy": 57.0,
-        "frames": 3,
-        "fps": 12.0
+        "frames": 6,
+        "fps": 24.0
       },
       {
         "start_s": 4.017,
         "end_s": 4.233,
         "kind": "move",
         "peak_energy": 30.74,
-        "frames": 3,
-        "fps": 13.9
+        "frames": 5,
+        "fps": 23.1
       },
       {
         "start_s": 4.5,
         "end_s": 4.717,
         "kind": "move",
         "peak_energy": 118.375,
-        "frames": 3,
-        "fps": 13.8
+        "frames": 5,
+        "fps": 23.0
       },
       {
         "start_s": 5.0,
         "end_s": 5.217,
         "kind": "move",
         "peak_energy": 115.167,
-        "frames": 3,
-        "fps": 13.8
+        "frames": 5,
+        "fps": 23.0
       },
       {
         "start_s": 5.5,
         "end_s": 5.833,
         "kind": "move",
         "peak_energy": 88.719,
-        "frames": 3,
-        "fps": 9.0
+        "frames": 7,
+        "fps": 21.0
       },
       {
         "start_s": 6.0,
         "end_s": 6.183,
         "kind": "move",
         "peak_energy": 23.823,
-        "frames": 3,
-        "fps": 16.4
+        "frames": 4,
+        "fps": 21.9
       },
       {
         "start_s": 6.5,
         "end_s": 7.333,
         "kind": "move",
         "peak_energy": 21.604,
-        "frames": 3,
-        "fps": 3.6
+        "frames": 17,
+        "fps": 20.4
       },
       {
         "start_s": 7.5,
         "end_s": 7.667,
         "kind": "move",
         "peak_energy": 40.812,
-        "frames": 3,
-        "fps": 18.0
+        "frames": 4,
+        "fps": 24.0
       },
       {
         "start_s": 8.0,
         "end_s": 11.683,
         "kind": "move",
         "peak_energy": 92.5,
-        "frames": 3,
-        "fps": 0.8
+        "frames": 74,
+        "fps": 20.1
       },
       {
         "start_s": 12.017,
         "end_s": 12.217,
         "kind": "move",
         "peak_energy": 116.865,
-        "frames": 3,
-        "fps": 15.0
+        "frames": 5,
+        "fps": 25.0
       },
       {
         "start_s": 12.483,
         "end_s": 12.767,
         "kind": "move",
         "peak_energy": 44.646,
-        "frames": 3,
-        "fps": 10.6
+        "frames": 6,
+        "fps": 21.1
       },
       {
         "start_s": 12.983,
         "end_s": 13.267,
         "kind": "move",
         "peak_energy": 49.094,
-        "frames": 3,
-        "fps": 10.6
+        "frames": 6,
+        "fps": 21.1
       },
       {
         "start_s": 13.5,
@@ -1085,8 +1181,8 @@
         "end_s": 14.383,
         "kind": "move",
         "peak_energy": 60.667,
-        "frames": 3,
-        "fps": 6.0
+        "frames": 11,
+        "fps": 22.0
       }
     ]
   }

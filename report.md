@@ -71,64 +71,80 @@ peak 118.375 @ 4.5s ﹞ mean 14.175 ﹞ hold threshold 3.276
 
 ## Curated frames
 
-_Auto-decomposed (frames allocated by motion magnitude): frames concentrated on 21 motion beat(s); each hold gets one frame._
+_Auto-decomposed (uniform sampling): frames concentrated on 21 motion beat(s); each hold gets one frame._
 
-- beat 0.00每0.23s (move): 3 frames @ ~12.9fps
-- beat 0.52每0.75s (move): 3 frames @ ~12.9fps
-- beat 1.02每1.20s (move): 3 frames @ ~16.4fps
-- beat 1.52每1.70s (move): 3 frames @ ~16.4fps
-- beat 1.97每2.20s (move): 3 frames @ ~12.9fps
-- beat 2.48每2.73s (move): 3 frames @ ~12.0fps
-- beat 2.98每3.23s (move): 3 frames @ ~12.0fps
-- beat 3.47每3.72s (move): 3 frames @ ~12.0fps
-- beat 4.02每4.23s (move): 3 frames @ ~13.9fps
-- beat 4.50每4.72s (move): 3 frames @ ~13.8fps
-- beat 5.00每5.22s (move): 3 frames @ ~13.8fps
-- beat 5.50每5.83s (move): 3 frames @ ~9.0fps
-- beat 6.00每6.18s (move): 3 frames @ ~16.4fps
-- beat 6.50每7.33s (move): 3 frames @ ~3.6fps
-- beat 7.50每7.67s (move): 3 frames @ ~18.0fps
-- beat 8.00每11.68s (move): 3 frames @ ~0.8fps
-- beat 12.02每12.22s (move): 3 frames @ ~15.0fps
-- beat 12.48每12.77s (move): 3 frames @ ~10.6fps
-- beat 12.98每13.27s (move): 3 frames @ ~10.6fps
+- beat 0.00每0.23s (move): 5 frames @ ~21.5fps
+- beat 0.52每0.75s (move): 5 frames @ ~21.5fps
+- beat 1.02每1.20s (move): 4 frames @ ~21.9fps
+- beat 1.52每1.70s (move): 4 frames @ ~21.9fps
+- beat 1.97每2.20s (move): 5 frames @ ~21.5fps
+- beat 2.48每2.73s (move): 6 frames @ ~24.0fps
+- beat 2.98每3.23s (move): 6 frames @ ~24.0fps
+- beat 3.47每3.72s (move): 6 frames @ ~24.0fps
+- beat 4.02每4.23s (move): 5 frames @ ~23.1fps
+- beat 4.50每4.72s (move): 5 frames @ ~23.0fps
+- beat 5.00每5.22s (move): 5 frames @ ~23.0fps
+- beat 5.50每5.83s (move): 7 frames @ ~21.0fps
+- beat 6.00每6.18s (move): 4 frames @ ~21.9fps
+- beat 6.50每7.33s (move): 17 frames @ ~20.4fps
+- beat 7.50每7.67s (move): 4 frames @ ~24.0fps
+- beat 8.00每11.68s (move): 74 frames @ ~20.1fps
+- beat 12.02每12.22s (move): 5 frames @ ~25.0fps
+- beat 12.48每12.77s (move): 6 frames @ ~21.1fps
+- beat 12.98每13.27s (move): 6 frames @ ~21.1fps
 - beat 13.50每13.63s (move): 3 frames @ ~22.6fps
-- beat 13.88每14.38s (move): 3 frames @ ~6.0fps
+- beat 13.88每14.38s (move): 11 frames @ ~22.0fps
 
-32 PNG frame(s). Read them in order; the filename encodes timestamp + why it was picked.
+48 PNG frame(s). Read them in order; the filename encodes timestamp + why it was picked.
 
 - `t=0.0s` **start** ↙ `.motiscope\video-a84dddf2\frames\frame_000_t0s_start.png`
-- `t=0.233s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_001_t0.23s_move.png`
-- `t=0.75s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_002_t0.75s_move.png`
-- `t=1.108s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_003_t1.11s_move.png`
+- `t=0.517s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_001_t0.52s_move.png`
+- `t=0.692s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_002_t0.69s_move.png`
+- `t=1.2s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_003_t1.2s_move.png`
 - `t=1.6s` **peak** ↙ `.motiscope\video-a84dddf2\frames\frame_004_t1.6s_peak.png`
-- `t=1.967s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_005_t1.97s_move.png`
+- `t=2.025s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_005_t2.02s_move.png`
 - `t=2.483s` **peak** ↙ `.motiscope\video-a84dddf2\frames\frame_006_t2.48s_peak.png`
-- `t=2.833s` **keypose** ↙ `.motiscope\video-a84dddf2\frames\frame_007_t2.83s_keypose.png`
-- `t=3.333s` **keypose** ↙ `.motiscope\video-a84dddf2\frames\frame_008_t3.33s_keypose.png`
-- `t=3.717s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_009_t3.72s_move.png`
-- `t=4.125s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_010_t4.12s_move.png`
-- `t=4.5s` **peak** ↙ `.motiscope\video-a84dddf2\frames\frame_011_t4.5s_peak.png`
-- `t=5.0s` **peak** ↙ `.motiscope\video-a84dddf2\frames\frame_012_t5s_peak.png`
-- `t=5.483s` **peak** ↙ `.motiscope\video-a84dddf2\frames\frame_013_t5.48s_peak.png`
-- `t=6.091s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_014_t6.09s_move.png`
-- `t=6.5s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_015_t6.5s_move.png`
-- `t=7.333s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_016_t7.33s_move.png`
-- `t=7.583s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_017_t7.58s_move.png`
-- `t=8.267s` **peak** ↙ `.motiscope\video-a84dddf2\frames\frame_018_t8.27s_peak.png`
-- `t=9.017s` **peak** ↙ `.motiscope\video-a84dddf2\frames\frame_019_t9.02s_peak.png`
-- `t=9.841s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_020_t9.84s_move.png`
-- `t=10.517s` **peak** ↙ `.motiscope\video-a84dddf2\frames\frame_021_t10.52s_peak.png`
-- `t=11.017s` **peak** ↙ `.motiscope\video-a84dddf2\frames\frame_022_t11.02s_peak.png`
-- `t=11.45s` **keypose** ↙ `.motiscope\video-a84dddf2\frames\frame_023_t11.45s_keypose.png`
-- `t=11.75s` **keypose** ↙ `.motiscope\video-a84dddf2\frames\frame_024_t11.75s_keypose.png`
-- `t=12.117s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_025_t12.12s_move.png`
-- `t=12.617s` **peak** ↙ `.motiscope\video-a84dddf2\frames\frame_026_t12.62s_peak.png`
-- `t=13.125s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_027_t13.12s_move.png`
-- `t=13.5s` **peak** ↙ `.motiscope\video-a84dddf2\frames\frame_028_t13.5s_peak.png`
-- `t=13.767s` **keypose** ↙ `.motiscope\video-a84dddf2\frames\frame_029_t13.77s_keypose.png`
-- `t=14.133s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_030_t14.13s_move.png`
-- `t=14.533s` **keypose** ↙ `.motiscope\video-a84dddf2\frames\frame_031_t14.53s_keypose.png`
+- `t=2.683s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_007_t2.68s_move.png`
+- `t=3.083s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_008_t3.08s_move.png`
+- `t=3.333s` **keypose** ↙ `.motiscope\video-a84dddf2\frames\frame_009_t3.33s_keypose.png`
+- `t=3.667s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_010_t3.67s_move.png`
+- `t=4.125s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_011_t4.12s_move.png`
+- `t=4.5s` **peak** ↙ `.motiscope\video-a84dddf2\frames\frame_012_t4.5s_peak.png`
+- `t=4.817s` **keypose** ↙ `.motiscope\video-a84dddf2\frames\frame_013_t4.82s_keypose.png`
+- `t=5.163s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_014_t5.16s_move.png`
+- `t=5.667s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_015_t5.67s_move.png`
+- `t=6.061s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_016_t6.06s_move.png`
+- `t=6.467s` **keypose** ↙ `.motiscope\video-a84dddf2\frames\frame_017_t6.47s_keypose.png`
+- `t=6.708s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_018_t6.71s_move.png`
+- `t=6.917s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_019_t6.92s_move.png`
+- `t=7.125s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_020_t7.12s_move.png`
+- `t=7.433s` **keypose** ↙ `.motiscope\video-a84dddf2\frames\frame_021_t7.43s_keypose.png`
+- `t=7.667s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_022_t7.67s_move.png`
+- `t=8.151s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_023_t8.15s_move.png`
+- `t=8.353s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_024_t8.35s_move.png`
+- `t=8.605s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_025_t8.61s_move.png`
+- `t=8.807s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_026_t8.81s_move.png`
+- `t=9.059s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_027_t9.06s_move.png`
+- `t=9.283s` **peak** ↙ `.motiscope\video-a84dddf2\frames\frame_028_t9.28s_peak.png`
+- `t=9.463s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_029_t9.46s_move.png`
+- `t=9.715s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_030_t9.71s_move.png`
+- `t=9.917s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_031_t9.92s_move.png`
+- `t=10.169s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_032_t10.17s_move.png`
+- `t=10.422s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_033_t10.42s_move.png`
+- `t=10.624s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_034_t10.62s_move.png`
+- `t=10.825s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_035_t10.82s_move.png`
+- `t=11.017s` **peak** ↙ `.motiscope\video-a84dddf2\frames\frame_036_t11.02s_peak.png`
+- `t=11.229s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_037_t11.23s_move.png`
+- `t=11.481s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_038_t11.48s_move.png`
+- `t=11.683s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_039_t11.68s_move.png`
+- `t=12.167s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_040_t12.17s_move.png`
+- `t=12.54s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_041_t12.54s_move.png`
+- `t=12.767s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_042_t12.77s_move.png`
+- `t=13.21s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_043_t13.21s_move.png`
+- `t=13.566s` **move** ↙ `.motiscope\video-a84dddf2\frames\frame_044_t13.57s_move.png`
+- `t=13.967s` **peak** ↙ `.motiscope\video-a84dddf2\frames\frame_045_t13.97s_peak.png`
+- `t=14.167s` **peak** ↙ `.motiscope\video-a84dddf2\frames\frame_046_t14.17s_peak.png`
+- `t=14.533s` **keypose** ↙ `.motiscope\video-a84dddf2\frames\frame_047_t14.53s_keypose.png`
 
 ## Confidence
 
